@@ -82,7 +82,7 @@ demo = gr.Interface(
     inputs=gr.Image(type="numpy", label="Upload a Fossil Image"),
     outputs=[gr.Image(type="numpy", label="Processed Result"),
              gr.Markdown(label="Prediction Details")],
-    title="Fossil Scanner AI",a
+    title="Fossil Scanner AI", a
     description="Upload a fossil image, AI will detect it automatically. Bounding boxes will be outlined with a label card.",
     theme="default",
     examples=[["th.jpg"]]
